@@ -57,7 +57,6 @@ I enjoy competitive programming and continuously improving my problem-solving sk
 
 - **LeetCode:** 1614 Rating | Top 20%
 - **CodeChef:** 3-Star | 1602 Rating
-- **Codeforces:** 999 Rating
 - **HackerRank:** 5-Star Problem Solving
 
 ---
